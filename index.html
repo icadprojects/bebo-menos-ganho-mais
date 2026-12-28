@@ -3,14 +3,19 @@
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23082956'/%3E%3Cpath d='M12 32h40' stroke='%23BEFF00' stroke-width='8'/%3E%3C/svg%3E">
   <title>Bebo menos. Ganho mais. | ICAD</title>
   <style>
     :root {
-      --icad-dark: #064E3B;
-      --icad-primary: #047857;
-      --icad-lime: #84CC16;
-      --icad-light: #ECFCCB;
-      --bg: #F9FAFB;
+      --campaign-navy: #082956;
+      --campaign-navy-soft: #0C3B82;
+      --campaign-lime: #BEFF00;
+      --campaign-cyan: #00BFC8;
+      --icad-dark: #082956;
+      --icad-primary: #00AFC0;
+      --icad-lime: #BEFF00;
+      --icad-light: #ECFFB8;
+      --bg: #F6F8FC;
       --text: #1F2937;
     }
 
@@ -231,20 +236,29 @@
       background: var(--icad-lime);
     }
 
-    /* Painel editorial, sem iconografia decorativa */
-    body { background: #e8eceb; }
-    .app { background: linear-gradient(160deg,#f6f8f7 0%,#eaf0ee 54%,#f9faf9 100%); }
-    .top-bar { padding: 17px 22px; }
+    /* Identidade visual da campanha */
+    body { background: #E9EEF6; }
+    .app { background: linear-gradient(160deg,#F8FAFE 0%,#EDF3FA 54%,#FFFFFF 100%); }
+    .top-bar { padding: 17px 22px; border-bottom: 1px solid #DDE5F0; }
     .top-bar img { height: auto; width: min(205px,65%); max-height: 62px; object-fit: contain; object-position: left center; }
-    header { background: linear-gradient(130deg,#103d38 0%,#17574c 100%); padding: 29px 24px; border-bottom: 3px solid #a9cb8b; }
-    header h1 { font-size: 2rem; letter-spacing: -.035em; }
+    header { background: var(--campaign-navy); padding: 29px 24px 28px; border-bottom: 0; position: relative; overflow: hidden; }
+    header::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 8px; background: var(--campaign-lime); }
+    header::after { content: ''; position: absolute; width: 175px; height: 175px; right: -132px; top: -92px; border: 5px solid var(--campaign-lime); border-radius: 50%; box-shadow: 0 0 0 3px var(--campaign-cyan); }
+    header h1 { font-size: 2rem; letter-spacing: -.035em; position: relative; z-index: 1; }
+    header h1 span { color: var(--campaign-lime); }
+    header p { position: relative; z-index: 1; }
     .grid-btns { gap: 9px; padding: 18px 16px; }
-    .tab-btn { min-height: 76px; justify-content: flex-start; text-align: left; padding: 16px 15px; border: 1px solid #d7e2dc; border-radius: 11px; background: #fff; color: #183e37; font-size: 1rem; box-shadow: 0 3px 9px rgba(18,60,51,.045); position: relative; }
-    .tab-btn::after { content: '↗'; position: absolute; right: 14px; top: 12px; font-size: 16px; font-weight: 400; color: #7a9a8d; }
-    .tab-btn.active { background: #e2eee8; border-color: #28745c; box-shadow: inset 3px 0 0 #28745c; }
-    .card, details { border: 1px solid #e0e9e3; border-radius: 12px; box-shadow: 0 5px 20px rgba(17,59,48,.045); }
-    .card h2 { font-size: 1.25rem; letter-spacing: -.02em; }
-    .highlight-result { background: #153f37; }
+    .tab-btn { min-height: 76px; justify-content: flex-start; text-align: left; padding: 16px 15px; border: 1px solid #DDE5F0; border-radius: 11px; background: #fff; color: var(--campaign-navy); font-size: 1rem; box-shadow: 0 4px 14px rgba(8,41,86,.06); position: relative; }
+    .tab-btn::after { content: '↗'; position: absolute; right: 14px; top: 12px; font-size: 16px; font-weight: 400; color: var(--campaign-cyan); }
+    .tab-btn.active { background: var(--icad-light); border-color: var(--campaign-cyan); box-shadow: inset 4px 0 0 var(--campaign-lime), 0 5px 14px rgba(8,41,86,.08); }
+    .card, details { border: 1px solid #DFE7F2; border-radius: 12px; box-shadow: 0 5px 20px rgba(8,41,86,.055); }
+    .card h2 { font-size: 1.25rem; letter-spacing: -.02em; color: var(--campaign-navy); }
+    input[type="range"] { accent-color: var(--campaign-cyan); }
+    .highlight-result { background: var(--campaign-navy); }
+    .highlight-result strong { color: var(--campaign-lime); }
+    .help-box { background: var(--campaign-navy); }
+    .help-box h3 { color: var(--campaign-lime); }
+    .help-link.primary { background: var(--campaign-lime); color: var(--campaign-navy); }
     @media(max-width:350px) { .tab-btn { font-size:.9rem; padding:13px 10px; } .tab-btn::after { right:8px; } }
   </style>
 </head>
